@@ -89,48 +89,48 @@
 # class Car:
 #     pass
 
-class Person:
-   def __init__(self, name):
-       self.name = name
+# class Person:
+#    def __init__(self, name):
+#        self.name = name
 
 
-class Student(Person):
-   def study(self):
-       return f"{self.name} is studying"
+# class Student(Person):
+#    def study(self):
+#        return f"{self.name} is studying"
 
 
-class Teacher(Person):
-   def teach(self):
-       return f"{self.name} is teaching"
+# class Teacher(Person):
+#    def teach(self):
+#        return f"{self.name} is teaching"
 
 
-s = Student("John")
-t = Teacher("Mr Smith")
+# s = Student("John")
+# t = Teacher("Mr Smith")
 
 
-print(s.study())
-print(t.teach())
+# print(s.study())
+# print(t.teach())
 
-class Person:
-   def __init__(self, name):
-       self.name = name
-
-
-class Student(Person):
-   def study(self):
-       return f"{self.name} is studying"
+# class Person:
+#    def __init__(self, name):
+#        self.name = name
 
 
-class Teacher(Person):
-   def teach(self):
-       return f"{self.name} is teaching"
+# class Student(Person):
+#    def study(self):
+#        return f"{self.name} is studying"
 
 
-s = Student("John")
-t = Teacher("Mr Smith")
+# class Teacher(Person):
+#    def teach(self):
+#        return f"{self.name} is teaching"
 
 
-print(s.study())
-print(t.teach())
+# s = Student("John")
+# t = Teacher("Mr Smith")
+
+
+# print(s.study())
+# print(t.teach())
 
 
